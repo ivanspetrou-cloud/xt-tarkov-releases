@@ -1,8 +1,15 @@
 {
- "t": 1795880929624,
+ "t": 1795967261106,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7324",
+   "url": "https://t.me/escapefromtarkovRU/7324",
+   "date": "2026-11-29T15:00:28+00:00",
+   "title": "Второй день ивента Golden Coin 2 по #EscapefromTarkov стартовал!",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7323",
    "url": "https://t.me/escapefromtarkovRU/7323",
@@ -120,13 +127,6 @@
    "url": "https://t.me/escapefromtarkovRU/7305",
    "date": "2026-11-19T12:13:58+00:00",
    "title": "Список модификаторов второго сезона #UNTARControl в #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7304",
-   "url": "https://t.me/escapefromtarkovRU/7304",
-   "date": "2026-11-18T14:00:12+00:00",
-   "title": "В новом выпуске «Дневников разработчиков» мы расскажем об обновлении 1.3.5.0, которое запланировано к…",
    "codes": []
   }
  ]
