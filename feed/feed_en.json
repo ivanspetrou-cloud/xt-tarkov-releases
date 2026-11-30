@@ -1,8 +1,15 @@
 {
- "t": 1796029858549,
+ "t": 1796035828923,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7026",
+   "url": "https://t.me/escapefromtarkovEN/7026",
+   "date": "2026-11-30T10:18:41+00:00",
+   "title": "We have started the installation of tech update for #TarkovArena.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7025",
    "url": "https://t.me/escapefromtarkovEN/7025",
@@ -120,13 +127,6 @@
    "url": "https://t.me/escapefromtarkovEN/7006",
    "date": "2026-11-23T13:02:56+00:00",
    "title": "New PMC appearance options in the #UNTARControl Battle Pass rewards.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7005",
-   "url": "https://t.me/escapefromtarkovEN/7005",
-   "date": "2026-11-20T12:55:24+00:00",
-   "title": "An in-game event has started in the Seasonal mode of #EscapefromTarkov.",
    "codes": []
   }
  ]
