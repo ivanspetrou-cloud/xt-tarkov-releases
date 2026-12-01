@@ -1,8 +1,20 @@
 {
- "t": 1796054869456,
+ "t": 1796129392896,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7327",
+   "url": "https://t.me/escapefromtarkovRU/7327",
+   "date": "2026-12-01T12:00:46+00:00",
+   "title": "Ассортимент Центра Расширений регулярно обновляется: уникальные облики Убежища, выгодные наборы тактической…",
+   "codes": [
+    {
+     "code": "EXPANSIONHUB",
+     "note": ""
+    }
+   ]
+  },
   {
    "id": "escapefromtarkovRU/7326",
    "url": "https://t.me/escapefromtarkovRU/7326",
@@ -120,13 +132,6 @@
    "url": "https://t.me/escapefromtarkovRU/7308",
    "date": "2026-11-23T13:02:52+00:00",
    "title": "Новые варианты внешности ЧВК в наградах Боевого Пропуска #UNTARControl.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7307",
-   "url": "https://t.me/escapefromtarkovRU/7307",
-   "date": "2026-11-20T12:55:20+00:00",
-   "title": "В сезонном режиме #EscapefromTarkov стартовало внутриигровое событие.",
    "codes": []
   }
  ]
