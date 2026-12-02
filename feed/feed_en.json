@@ -1,8 +1,15 @@
 {
- "t": 1796129393351,
+ "t": 1796210385837,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7030",
+   "url": "https://t.me/escapefromtarkovEN/7030",
+   "date": "2026-12-02T09:21:27+00:00",
+   "title": "We have installed a technical update for #EscapefromTarkov.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7029",
    "url": "https://t.me/escapefromtarkovEN/7029",
@@ -132,13 +139,6 @@
    "url": "https://t.me/escapefromtarkovEN/7010",
    "date": "2026-11-24T10:30:26+00:00",
    "title": "The outbreak has been contained.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7009",
-   "url": "https://t.me/escapefromtarkovEN/7009",
-   "date": "2026-11-24T07:00:52+00:00",
-   "title": "We have started the installation of update 1.3.5.0 for #EscapefromTarkov.",
    "codes": []
   }
  ]
