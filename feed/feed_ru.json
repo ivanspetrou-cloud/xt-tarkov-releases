@@ -1,8 +1,15 @@
 {
- "t": 1796210385367,
+ "t": 1796218381100,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7329",
+   "url": "https://t.me/escapefromtarkovRU/7329",
+   "date": "2026-12-02T11:30:01+00:00",
+   "title": "Сравнение производительности #EscapefromTarkov до и после выхода обновления 1.3.5.0 на локации Улицы Таркова.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7328",
    "url": "https://t.me/escapefromtarkovRU/7328",
@@ -132,13 +139,6 @@
    "url": "https://t.me/escapefromtarkovRU/7310",
    "date": "2026-11-23T17:16:33+00:00",
    "title": "Завтра, 24 ноября, в 10:00 МСК мы планируем установку обновления 1.3.5.0 для #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7308",
-   "url": "https://t.me/escapefromtarkovRU/7308",
-   "date": "2026-11-23T13:02:52+00:00",
-   "title": "Новые варианты внешности ЧВК в наградах Боевого Пропуска #UNTARControl.",
    "codes": []
   }
  ]
