@@ -1,8 +1,15 @@
 {
- "t": 1796218381554,
+ "t": 1796311818164,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7032",
+   "url": "https://t.me/escapefromtarkovEN/7032",
+   "date": "2026-12-03T15:01:31+00:00",
+   "title": "Hold the Point — coming soon to Twitch!",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7031",
    "url": "https://t.me/escapefromtarkovEN/7031",
@@ -139,13 +146,6 @@
    "url": "https://t.me/escapefromtarkovEN/7012",
    "date": "2026-11-24T12:31:24+00:00",
    "title": "The installation of patch 1.3.5.0 in #EscapefromTarkov is complete.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7010",
-   "url": "https://t.me/escapefromtarkovEN/7010",
-   "date": "2026-11-24T10:30:26+00:00",
-   "title": "The outbreak has been contained.",
    "codes": []
   }
  ]
