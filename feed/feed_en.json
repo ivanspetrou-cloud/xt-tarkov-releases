@@ -1,8 +1,15 @@
 {
- "t": 1796311818164,
+ "t": 1796388360720,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7033",
+   "url": "https://t.me/escapefromtarkovEN/7033",
+   "date": "2026-12-04T12:04:48+00:00",
+   "title": "Kord Breach - only three days left!",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7032",
    "url": "https://t.me/escapefromtarkovEN/7032",
@@ -139,13 +146,6 @@
    "url": "https://t.me/escapefromtarkovEN/7013",
    "date": "2026-11-25T10:31:52+00:00",
    "title": "Fairer Matchmaking in Escape from Tarkov: Arena",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7012",
-   "url": "https://t.me/escapefromtarkovEN/7012",
-   "date": "2026-11-24T12:31:24+00:00",
-   "title": "The installation of patch 1.3.5.0 in #EscapefromTarkov is complete.",
    "codes": []
   }
  ]
