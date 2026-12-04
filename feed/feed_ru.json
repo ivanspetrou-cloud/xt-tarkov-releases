@@ -1,8 +1,22 @@
 {
- "t": 1796388360234,
+ "t": 1796403949483,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7333",
+   "url": "https://t.me/escapefromtarkovRU/7333",
+   "date": "2026-12-04T16:46:53+00:00",
+   "title": "Внесены балансировочные правки в #EscapefromTarkov.",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovRU/7332",
+   "url": "https://t.me/escapefromtarkovRU/7332",
+   "date": "2026-12-04T16:00:01+00:00",
+   "title": "UNTARControl #EscapefromTarkov",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7331",
    "url": "https://t.me/escapefromtarkovRU/7331",
@@ -132,13 +146,6 @@
    "url": "https://t.me/escapefromtarkovRU/7314",
    "date": "2026-11-24T12:31:15+00:00",
    "title": "Установка обновления 1.3.5.0 в #EscapefromTarkov завершена.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7312",
-   "url": "https://t.me/escapefromtarkovRU/7312",
-   "date": "2026-11-24T10:30:21+00:00",
-   "title": "Вспышку заражения удалось подавить.",
    "codes": []
   }
  ]
