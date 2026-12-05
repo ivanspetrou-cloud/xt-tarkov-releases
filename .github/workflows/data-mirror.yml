@@ -1,0 +1,30 @@
+name: data-mirror
+# Раз в 3 часа: копия данных json.tarkov.dev (цены, торговцы, бартеры, крафты, Гуны) для оверлея XT - на случай, если
+# tarkov.dev недоступен. Ветка data перезаписывается одним коммитом, история не копится.
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: data-mirror
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node mirror/mirror.mjs out
+      - env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          git init -q -b data
+          git config user.name "xt-feed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "data: копия tarkov.dev"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
