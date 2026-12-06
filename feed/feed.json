@@ -1,5 +1,5 @@
 {
- "t": 1796512722080,
+ "t": 1796560023454,
  "channel": "metadvij",
  "name": "Тарковское Метадвижение",
  "posts": [
@@ -206,18 +206,6 @@
     {
      "code": "JUST150TARCOINS",
      "note": ""
-    }
-   ]
-  },
-  {
-   "id": "metadvij/5203",
-   "url": "https://t.me/metadvij/5203",
-   "date": "2026-10-07T11:39:01+00:00",
-   "title": "Очередная халява со снарягой Black Division",
-   "codes": [
-    {
-     "code": "INVEN",
-     "note": "PvE"
     }
    ]
   }
