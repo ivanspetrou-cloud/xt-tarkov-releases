@@ -1,8 +1,22 @@
 {
- "t": 1796690708915,
+ "t": 1796772510246,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7040",
+   "url": "https://t.me/escapefromtarkovEN/7040",
+   "date": "2026-12-08T16:00:05+00:00",
+   "title": "Tomorrow, December 9, at 7:00 AM GMT / 2:00 AM EST, we are planning to perform technical maintenance on the…",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7039",
+   "url": "https://t.me/escapefromtarkovEN/7039",
+   "date": "2026-12-08T14:30:07+00:00",
+   "title": "UNTARControl #EscapefromTarkov",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7038",
    "url": "https://t.me/escapefromtarkovEN/7038",
@@ -125,20 +139,6 @@
    "url": "https://t.me/escapefromtarkovEN/7020",
    "date": "2026-11-28T15:00:25+00:00",
    "title": "The first day of the Golden Coin 2 event in #EscapefromTarkov has begun!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7019",
-   "url": "https://t.me/escapefromtarkovEN/7019",
-   "date": "2026-11-27T16:01:59+00:00",
-   "title": "Black Friday has begun!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7018",
-   "url": "https://t.me/escapefromtarkovEN/7018",
-   "date": "2026-11-27T14:03:04+00:00",
-   "title": "In this video, we're customizing the MP-153.",
    "codes": []
   }
  ]
