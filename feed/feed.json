@@ -1,8 +1,15 @@
 {
- "t": 1796642621193,
+ "t": 1796690708213,
  "channel": "metadvij",
  "name": "Тарковское Метадвижение",
  "posts": [
+  {
+   "id": "metadvij/5388",
+   "url": "https://t.me/metadvij/5388",
+   "date": "2026-12-07T20:13:35+00:00",
+   "title": "Новые достижения в Таркове",
+   "codes": []
+  },
   {
    "id": "metadvij/5387",
    "url": "https://t.me/metadvij/5387",
@@ -91,13 +98,6 @@
    "codes": []
   },
   {
-   "id": "metadvij/5368",
-   "url": "https://t.me/metadvij/5368",
-   "date": "2026-11-27T15:17:40+00:00",
-   "title": "Изменения спавна фигурок Tarko",
-   "codes": []
-  },
-  {
    "id": "metadvij/5365",
    "url": "https://t.me/metadvij/5365",
    "date": "2026-11-25T17:56:06+00:00",
@@ -182,18 +182,6 @@
     {
      "code": "UNDEADTARKOV",
      "note": ""
-    }
-   ]
-  },
-  {
-   "id": "metadvij/5206",
-   "url": "https://t.me/metadvij/5206",
-   "date": "2026-10-08T12:01:36+00:00",
-   "title": "Последний промокод для PvE-режима",
-   "codes": [
-    {
-     "code": "PVEPRESTIGE",
-     "note": "PvE"
     }
    ]
   }

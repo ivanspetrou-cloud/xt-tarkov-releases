@@ -1,8 +1,15 @@
 {
- "t": 1796403949483,
+ "t": 1796690708536,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7334",
+   "url": "https://t.me/escapefromtarkovRU/7334",
+   "date": "2026-12-07T11:33:27+00:00",
+   "title": "Мы установили техническое обновление для #EscapefromTarkov.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7333",
    "url": "https://t.me/escapefromtarkovRU/7333",
@@ -139,13 +146,6 @@
    "url": "https://t.me/escapefromtarkovRU/7315",
    "date": "2026-11-25T12:01:33+00:00",
    "title": "Стартовали номинации на Премию Steam 2026!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7314",
-   "url": "https://t.me/escapefromtarkovRU/7314",
-   "date": "2026-11-24T12:31:15+00:00",
-   "title": "Установка обновления 1.3.5.0 в #EscapefromTarkov завершена.",
    "codes": []
   }
  ]

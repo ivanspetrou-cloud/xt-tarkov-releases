@@ -1,8 +1,15 @@
 {
- "t": 1796411547489,
+ "t": 1796690708915,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7038",
+   "url": "https://t.me/escapefromtarkovEN/7038",
+   "date": "2026-12-07T11:33:42+00:00",
+   "title": "We have installed a technical update for #EscapefromTarkov.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7036",
    "url": "https://t.me/escapefromtarkovEN/7036",
@@ -132,13 +139,6 @@
    "url": "https://t.me/escapefromtarkovEN/7018",
    "date": "2026-11-27T14:03:04+00:00",
    "title": "In this video, we're customizing the MP-153.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7017",
-   "url": "https://t.me/escapefromtarkovEN/7017",
-   "date": "2026-11-27T11:51:46+00:00",
-   "title": "We have installed a technical update for #EscapefromTarkov.",
    "codes": []
   }
  ]
