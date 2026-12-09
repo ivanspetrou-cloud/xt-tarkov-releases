@@ -1,8 +1,36 @@
 {
- "t": 1796802837183,
+ "t": 1796858544023,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7045",
+   "url": "https://t.me/escapefromtarkovEN/7045",
+   "date": "2026-12-09T16:49:25+00:00",
+   "title": "Tomorrow, December 10 at 7:00 AM GMT / 2:00 AM EST, we are planning to install patch 0.6.3.0 for #TarkovArena.",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7044",
+   "url": "https://t.me/escapefromtarkovEN/7044",
+   "date": "2026-12-09T14:01:02+00:00",
+   "title": "EscapefromTarkov",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7043",
+   "url": "https://t.me/escapefromtarkovEN/7043",
+   "date": "2026-12-09T13:18:01+00:00",
+   "title": "UNTARControl #EscapefromTarkov",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7042",
+   "url": "https://t.me/escapefromtarkovEN/7042",
+   "date": "2026-12-09T10:29:12+00:00",
+   "title": "Technical maintenance on #EscapefromTarkov servers is complete.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7041",
    "url": "https://t.me/escapefromtarkovEN/7041",
@@ -111,34 +139,6 @@
    "url": "https://t.me/escapefromtarkovEN/7026",
    "date": "2026-11-30T10:18:41+00:00",
    "title": "We have started the installation of tech update for #TarkovArena.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7025",
-   "url": "https://t.me/escapefromtarkovEN/7025",
-   "date": "2026-11-30T08:45:02+00:00",
-   "title": "The #TarkovArena update has been delayed due to technical issues.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7023",
-   "url": "https://t.me/escapefromtarkovEN/7023",
-   "date": "2026-11-29T18:26:18+00:00",
-   "title": "The Golden Coin 2 event in #EscapefromTarkov has come to an end - it's time to announce the results!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7022",
-   "url": "https://t.me/escapefromtarkovEN/7022",
-   "date": "2026-11-29T16:43:25+00:00",
-   "title": "Tomorrow, November 30 at 7:00 AM GMT / 3:00 AM EDT, we are planning to install a tech patch for #TarkovArena.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7021",
-   "url": "https://t.me/escapefromtarkovEN/7021",
-   "date": "2026-11-29T15:00:34+00:00",
-   "title": "The second day of the Golden Coin 2 event in #EscapefromTarkov has begun!",
    "codes": []
   }
  ]
