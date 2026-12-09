@@ -1,8 +1,15 @@
 {
- "t": 1796772510246,
+ "t": 1796802837183,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7041",
+   "url": "https://t.me/escapefromtarkovEN/7041",
+   "date": "2026-12-09T07:00:31+00:00",
+   "title": "We have started technical maintenance on #EscapefromTarkov servers.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7040",
    "url": "https://t.me/escapefromtarkovEN/7040",
@@ -132,13 +139,6 @@
    "url": "https://t.me/escapefromtarkovEN/7021",
    "date": "2026-11-29T15:00:34+00:00",
    "title": "The second day of the Golden Coin 2 event in #EscapefromTarkov has begun!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7020",
-   "url": "https://t.me/escapefromtarkovEN/7020",
-   "date": "2026-11-28T15:00:25+00:00",
-   "title": "The first day of the Golden Coin 2 event in #EscapefromTarkov has begun!",
    "codes": []
   }
  ]
