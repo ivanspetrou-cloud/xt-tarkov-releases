@@ -1,8 +1,15 @@
 {
- "t": 1796858544023,
+ "t": 1796902298901,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7046",
+   "url": "https://t.me/escapefromtarkovEN/7046",
+   "date": "2026-12-10T07:05:24+00:00",
+   "title": "We have started the installation of update 0.6.3 for #TarkovArena.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7045",
    "url": "https://t.me/escapefromtarkovEN/7045",
@@ -132,13 +139,6 @@
    "url": "https://t.me/escapefromtarkovEN/7027",
    "date": "2026-11-30T14:58:07+00:00",
    "title": "We have installed a technical update for #TarkovArena.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7026",
-   "url": "https://t.me/escapefromtarkovEN/7026",
-   "date": "2026-11-30T10:18:41+00:00",
-   "title": "We have started the installation of tech update for #TarkovArena.",
    "codes": []
   }
  ]
