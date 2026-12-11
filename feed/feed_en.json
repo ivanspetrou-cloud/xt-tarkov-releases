@@ -1,8 +1,29 @@
 {
- "t": 1796964133260,
+ "t": 1797025949990,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7051",
+   "url": "https://t.me/escapefromtarkovEN/7051",
+   "date": "2026-12-11T20:36:11+00:00",
+   "title": "Bot Improvements in CheckPoint and Last Hero in #TarkovArena",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7050",
+   "url": "https://t.me/escapefromtarkovEN/7050",
+   "date": "2026-12-11T15:00:21+00:00",
+   "title": "Hold the Point is underway!",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7049",
+   "url": "https://t.me/escapefromtarkovEN/7049",
+   "date": "2026-12-11T13:07:30+00:00",
+   "title": "We are launching a series of Steam bundles featuring games where the stakes are high and victory requires a…",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7048",
    "url": "https://t.me/escapefromtarkovEN/7048",
@@ -114,32 +135,6 @@
    "date": "2026-12-03T15:01:31+00:00",
    "title": "Hold the Point — coming soon to Twitch!",
    "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7031",
-   "url": "https://t.me/escapefromtarkovEN/7031",
-   "date": "2026-12-02T11:30:01+00:00",
-   "title": "Streets of Tarkov performance comparison before and after the 1.3.5.0 update for #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7030",
-   "url": "https://t.me/escapefromtarkovEN/7030",
-   "date": "2026-12-02T09:21:27+00:00",
-   "title": "We have installed a technical update for #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7029",
-   "url": "https://t.me/escapefromtarkovEN/7029",
-   "date": "2026-12-01T12:00:50+00:00",
-   "title": "The Expansion Hub's inventory is regularly updated with unique Hideout finishes, great-value tactical…",
-   "codes": [
-    {
-     "code": "EXPANSIONHUB",
-     "note": ""
-    }
-   ]
   }
  ]
 }
