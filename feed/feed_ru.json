@@ -1,8 +1,15 @@
 {
- "t": 1796858543567,
+ "t": 1796964132840,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7341",
+   "url": "https://t.me/escapefromtarkovRU/7341",
+   "date": "2026-12-10T13:00:21+00:00",
+   "title": "UNTARControl #EscapefromTarkov",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7340",
    "url": "https://t.me/escapefromtarkovRU/7340",
@@ -139,13 +146,6 @@
    "url": "https://t.me/escapefromtarkovRU/7322",
    "date": "2026-11-27T16:02:06+00:00",
    "title": "Стартовала чёрная пятница, и на официальном сайте вас ждут скидки до 20% на издания и расширения!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7321",
-   "url": "https://t.me/escapefromtarkovRU/7321",
-   "date": "2026-11-27T14:02:59+00:00",
-   "title": "В этом видео мы модернизируем МР-153.",
    "codes": []
   }
  ]

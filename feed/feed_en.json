@@ -1,8 +1,22 @@
 {
- "t": 1796902298901,
+ "t": 1796964133260,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7048",
+   "url": "https://t.me/escapefromtarkovEN/7048",
+   "date": "2026-12-10T13:00:03+00:00",
+   "title": "UNTARControl #EscapefromTarkov",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7047",
+   "url": "https://t.me/escapefromtarkovEN/7047",
+   "date": "2026-12-10T12:08:47+00:00",
+   "title": "The installation of patch 0.6.3 in #TarkovArena is complete.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7046",
    "url": "https://t.me/escapefromtarkovEN/7046",
@@ -126,20 +140,6 @@
      "note": ""
     }
    ]
-  },
-  {
-   "id": "escapefromtarkovEN/7028",
-   "url": "https://t.me/escapefromtarkovEN/7028",
-   "date": "2026-11-30T15:24:28+00:00",
-   "title": "Only one week remains until the end of the Kord Breach season!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7027",
-   "url": "https://t.me/escapefromtarkovEN/7027",
-   "date": "2026-11-30T14:58:07+00:00",
-   "title": "We have installed a technical update for #TarkovArena.",
-   "codes": []
   }
  ]
 }
