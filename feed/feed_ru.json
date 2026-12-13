@@ -1,8 +1,15 @@
 {
- "t": 1797135483100,
+ "t": 1797190048199,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7345",
+   "url": "https://t.me/escapefromtarkovRU/7345",
+   "date": "2026-12-13T17:02:30+00:00",
+   "title": "Для проведения профилактических работ мы временно останавливаем работу серверов Escape from Tarkov.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7344",
    "url": "https://t.me/escapefromtarkovRU/7344",
@@ -139,13 +146,6 @@
    "url": "https://t.me/escapefromtarkovRU/7326",
    "date": "2026-11-30T15:24:33+00:00",
    "title": "До конца сезона Kord Breach осталась одна неделя!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7325",
-   "url": "https://t.me/escapefromtarkovRU/7325",
-   "date": "2026-11-29T18:26:14+00:00",
-   "title": "Ивент Golden Coin 2 по #EscapefromTarkov завершён — время итогов!",
    "codes": []
   }
  ]

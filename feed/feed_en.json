@@ -1,8 +1,15 @@
 {
- "t": 1797135483582,
+ "t": 1797190048942,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7053",
+   "url": "https://t.me/escapefromtarkovEN/7053",
+   "date": "2026-12-13T17:02:35+00:00",
+   "title": "We are temporarily suspending the Escape from Tarkov servers to perform technical maintenance.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7052",
    "url": "https://t.me/escapefromtarkovEN/7052",
@@ -127,13 +134,6 @@
    "url": "https://t.me/escapefromtarkovEN/7034",
    "date": "2026-12-04T16:00:01+00:00",
    "title": "UNTARControl #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7033",
-   "url": "https://t.me/escapefromtarkovEN/7033",
-   "date": "2026-12-04T12:04:48+00:00",
-   "title": "Kord Breach - only three days left!",
    "codes": []
   }
  ]
