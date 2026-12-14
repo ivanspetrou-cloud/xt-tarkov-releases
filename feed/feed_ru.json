@@ -1,8 +1,15 @@
 {
- "t": 1797190048199,
+ "t": 1797237832702,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7346",
+   "url": "https://t.me/escapefromtarkovRU/7346",
+   "date": "2026-12-13T21:28:41+00:00",
+   "title": "Уважаемые игроки!",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7345",
    "url": "https://t.me/escapefromtarkovRU/7345",
@@ -140,13 +147,6 @@
      "note": ""
     }
    ]
-  },
-  {
-   "id": "escapefromtarkovRU/7326",
-   "url": "https://t.me/escapefromtarkovRU/7326",
-   "date": "2026-11-30T15:24:33+00:00",
-   "title": "До конца сезона Kord Breach осталась одна неделя!",
-   "codes": []
   }
  ]
 }
