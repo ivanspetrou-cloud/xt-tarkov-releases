@@ -1,8 +1,15 @@
 {
- "t": 1797237832702,
+ "t": 1797316228888,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7347",
+   "url": "https://t.me/escapefromtarkovRU/7347",
+   "date": "2026-12-14T21:03:29+00:00",
+   "title": "Уважаемые игроки!",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7346",
    "url": "https://t.me/escapefromtarkovRU/7346",
@@ -135,18 +142,6 @@
    "date": "2026-12-02T09:21:23+00:00",
    "title": "Мы установили техническое обновление для #EscapefromTarkov.",
    "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7327",
-   "url": "https://t.me/escapefromtarkovRU/7327",
-   "date": "2026-12-01T12:00:46+00:00",
-   "title": "Ассортимент Центра Расширений регулярно обновляется: уникальные облики Убежища, выгодные наборы тактической…",
-   "codes": [
-    {
-     "code": "EXPANSIONHUB",
-     "note": ""
-    }
-   ]
   }
  ]
 }
