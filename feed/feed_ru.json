@@ -1,8 +1,15 @@
 {
- "t": 1797316228888,
+ "t": 1797388567627,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7348",
+   "url": "https://t.me/escapefromtarkovRU/7348",
+   "date": "2026-12-15T12:00:35+00:00",
+   "title": "UNTARControl #EscapefromTarkov",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7347",
    "url": "https://t.me/escapefromtarkovRU/7347",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovRU/7329",
    "date": "2026-12-02T11:30:01+00:00",
    "title": "Сравнение производительности #EscapefromTarkov до и после выхода обновления 1.3.5.0 на локации Улицы Таркова.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7328",
-   "url": "https://t.me/escapefromtarkovRU/7328",
-   "date": "2026-12-02T09:21:23+00:00",
-   "title": "Мы установили техническое обновление для #EscapefromTarkov.",
    "codes": []
   }
  ]
