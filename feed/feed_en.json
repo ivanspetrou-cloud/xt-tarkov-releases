@@ -1,8 +1,22 @@
 {
- "t": 1797388568158,
+ "t": 1797458968643,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7058",
+   "url": "https://t.me/escapefromtarkovEN/7058",
+   "date": "2026-12-16T17:32:39+00:00",
+   "title": "Ground Zero: a new Tactical Map in #TarkovArena",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7057",
+   "url": "https://t.me/escapefromtarkovEN/7057",
+   "date": "2026-12-16T15:16:11+00:00",
+   "title": "All #EscapefromTarkov players have been granted compensation for the duration of the maintenance period.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7056",
    "url": "https://t.me/escapefromtarkovEN/7056",
@@ -127,20 +141,6 @@
    "url": "https://t.me/escapefromtarkovEN/7039",
    "date": "2026-12-08T14:30:07+00:00",
    "title": "UNTARControl #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7038",
-   "url": "https://t.me/escapefromtarkovEN/7038",
-   "date": "2026-12-07T11:33:42+00:00",
-   "title": "We have installed a technical update for #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7037",
-   "url": "https://t.me/escapefromtarkovEN/7037",
-   "date": "2026-12-04T18:31:04+00:00",
-   "title": "The Best #TarkovArena Event",
    "codes": []
   }
  ]
