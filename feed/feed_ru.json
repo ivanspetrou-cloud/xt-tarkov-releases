@@ -1,8 +1,15 @@
 {
- "t": 1797458968142,
+ "t": 1797524883946,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7350",
+   "url": "https://t.me/escapefromtarkovRU/7350",
+   "date": "2026-12-17T14:00:27+00:00",
+   "title": "Сезон #UNTARControl покажет, как выглядела бы Норвинская область под усилившимся контролем сил ООН.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7349",
    "url": "https://t.me/escapefromtarkovRU/7349",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovRU/7331",
    "date": "2026-12-04T12:04:45+00:00",
    "title": "Kord Breach — осталось всего три дня!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7330",
-   "url": "https://t.me/escapefromtarkovRU/7330",
-   "date": "2026-12-03T15:01:24+00:00",
-   "title": "Hold the Point — скоро на Twitch!",
    "codes": []
   }
  ]
