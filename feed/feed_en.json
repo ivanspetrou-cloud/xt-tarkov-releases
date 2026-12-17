@@ -1,8 +1,15 @@
 {
- "t": 1797524884899,
+ "t": 1797540257596,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7061",
+   "url": "https://t.me/escapefromtarkovEN/7061",
+   "date": "2026-12-17T18:06:30+00:00",
+   "title": "Two holidays are approaching at once: Christmas and the start of #UNTARControl season!",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7060",
    "url": "https://t.me/escapefromtarkovEN/7060",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovEN/7042",
    "date": "2026-12-09T10:29:12+00:00",
    "title": "Technical maintenance on #EscapefromTarkov servers is complete.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7041",
-   "url": "https://t.me/escapefromtarkovEN/7041",
-   "date": "2026-12-09T07:00:31+00:00",
-   "title": "We have started technical maintenance on #EscapefromTarkov servers.",
    "codes": []
   }
  ]
