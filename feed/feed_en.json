@@ -1,8 +1,22 @@
 {
- "t": 1797597048469,
+ "t": 1797616276316,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7064",
+   "url": "https://t.me/escapefromtarkovEN/7064",
+   "date": "2026-12-18T15:00:33+00:00",
+   "title": "The UN presence in the #UNTARControl season will also affect location extracts.",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7063",
+   "url": "https://t.me/escapefromtarkovEN/7063",
+   "date": "2026-12-18T13:03:42+00:00",
+   "title": "We’re continuing our series of Steam bundles featuring games where cold calculation and adaptability are…",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7062",
    "url": "https://t.me/escapefromtarkovEN/7062",
@@ -127,20 +141,6 @@
    "url": "https://t.me/escapefromtarkovEN/7045",
    "date": "2026-12-09T16:49:25+00:00",
    "title": "Tomorrow, December 10 at 7:00 AM GMT / 2:00 AM EST, we are planning to install patch 0.6.3.0 for #TarkovArena.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7044",
-   "url": "https://t.me/escapefromtarkovEN/7044",
-   "date": "2026-12-09T14:01:02+00:00",
-   "title": "EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7043",
-   "url": "https://t.me/escapefromtarkovEN/7043",
-   "date": "2026-12-09T13:18:01+00:00",
-   "title": "UNTARControl #EscapefromTarkov",
    "codes": []
   }
  ]
