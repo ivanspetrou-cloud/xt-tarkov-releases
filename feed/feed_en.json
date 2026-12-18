@@ -1,8 +1,15 @@
 {
- "t": 1797540257596,
+ "t": 1797597048469,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7062",
+   "url": "https://t.me/escapefromtarkovEN/7062",
+   "date": "2026-12-18T11:30:01+00:00",
+   "title": "Even in a place as harsh as Tarkov, there is time to celebrate.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7061",
    "url": "https://t.me/escapefromtarkovEN/7061",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovEN/7043",
    "date": "2026-12-09T13:18:01+00:00",
    "title": "UNTARControl #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7042",
-   "url": "https://t.me/escapefromtarkovEN/7042",
-   "date": "2026-12-09T10:29:12+00:00",
-   "title": "Technical maintenance on #EscapefromTarkov servers is complete.",
    "codes": []
   }
  ]

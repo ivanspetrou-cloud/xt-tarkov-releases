@@ -1,8 +1,15 @@
 {
- "t": 1797540257106,
+ "t": 1797597047807,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7352",
+   "url": "https://t.me/escapefromtarkovRU/7352",
+   "date": "2026-12-18T11:31:04+00:00",
+   "title": "Даже в таком суровом месте, как Тарков, есть время для праздника.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7351",
    "url": "https://t.me/escapefromtarkovRU/7351",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovRU/7333",
    "date": "2026-12-04T16:46:53+00:00",
    "title": "Внесены балансировочные правки в #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7332",
-   "url": "https://t.me/escapefromtarkovRU/7332",
-   "date": "2026-12-04T16:00:01+00:00",
-   "title": "UNTARControl #EscapefromTarkov",
    "codes": []
   }
  ]
