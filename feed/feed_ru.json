@@ -1,8 +1,15 @@
 {
- "t": 1797616275198,
+ "t": 1797879082025,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7355",
+   "url": "https://t.me/escapefromtarkovRU/7355",
+   "date": "2026-12-21T15:01:35+00:00",
+   "title": "В этом видео мы разбираем FAMAS F1 Valorisé — модифицированный вариант знаменитой французской штурмовой…",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7354",
    "url": "https://t.me/escapefromtarkovRU/7354",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovRU/7336",
    "date": "2026-12-08T16:00:05+00:00",
    "title": "Завтра, 9 декабря, в 10:00 МСК мы планируем провести технические работы на серверах #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7335",
-   "url": "https://t.me/escapefromtarkovRU/7335",
-   "date": "2026-12-08T14:30:11+00:00",
-   "title": "UNTARControl #EscapefromTarkov",
    "codes": []
   }
  ]

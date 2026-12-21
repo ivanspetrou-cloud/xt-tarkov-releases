@@ -1,8 +1,22 @@
 {
- "t": 1797616276316,
+ "t": 1797879083021,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7066",
+   "url": "https://t.me/escapefromtarkovEN/7066",
+   "date": "2026-12-21T18:32:29+00:00",
+   "title": "SniperPoint ends on December 26",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7065",
+   "url": "https://t.me/escapefromtarkovEN/7065",
+   "date": "2026-12-21T15:03:36+00:00",
+   "title": "In this video, we disassemble the FAMAS F1 Valorisé, a modified variant of the famous French assault rifle.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7064",
    "url": "https://t.me/escapefromtarkovEN/7064",
@@ -120,27 +134,6 @@
    "url": "https://t.me/escapefromtarkovEN/7048",
    "date": "2026-12-10T13:00:03+00:00",
    "title": "UNTARControl #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7047",
-   "url": "https://t.me/escapefromtarkovEN/7047",
-   "date": "2026-12-10T12:08:47+00:00",
-   "title": "The installation of patch 0.6.3 in #TarkovArena is complete.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7046",
-   "url": "https://t.me/escapefromtarkovEN/7046",
-   "date": "2026-12-10T07:05:24+00:00",
-   "title": "We have started the installation of update 0.6.3 for #TarkovArena.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7045",
-   "url": "https://t.me/escapefromtarkovEN/7045",
-   "date": "2026-12-09T16:49:25+00:00",
-   "title": "Tomorrow, December 10 at 7:00 AM GMT / 2:00 AM EST, we are planning to install patch 0.6.3.0 for #TarkovArena.",
    "codes": []
   }
  ]
