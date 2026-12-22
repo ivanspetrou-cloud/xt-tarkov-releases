@@ -1,8 +1,15 @@
 {
- "t": 1797879082025,
+ "t": 1797954453934,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7356",
+   "url": "https://t.me/escapefromtarkovRU/7356",
+   "date": "2026-12-22T12:01:55+00:00",
+   "title": "Спроси у тишины, за кем идти.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7355",
    "url": "https://t.me/escapefromtarkovRU/7355",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovRU/7337",
    "date": "2026-12-09T07:00:27+00:00",
    "title": "Мы начали технические работы на серверах #EscapefromTarkov.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7336",
-   "url": "https://t.me/escapefromtarkovRU/7336",
-   "date": "2026-12-08T16:00:05+00:00",
-   "title": "Завтра, 9 декабря, в 10:00 МСК мы планируем провести технические работы на серверах #EscapefromTarkov.",
    "codes": []
   }
  ]
