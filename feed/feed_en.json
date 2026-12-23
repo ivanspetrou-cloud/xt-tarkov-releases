@@ -1,8 +1,22 @@
 {
- "t": 1797954455077,
+ "t": 1798043371613,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7070",
+   "url": "https://t.me/escapefromtarkovEN/7070",
+   "date": "2026-12-23T16:21:19+00:00",
+   "title": "Gate: Then and Now",
+   "codes": []
+  },
+  {
+   "id": "escapefromtarkovEN/7069",
+   "url": "https://t.me/escapefromtarkovEN/7069",
+   "date": "2026-12-23T14:00:01+00:00",
+   "title": "At the start of #UNTARControl, Flea Market will be unavailable in seasonal mode.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7067",
    "url": "https://t.me/escapefromtarkovEN/7067",
@@ -78,62 +92,6 @@
    "url": "https://t.me/escapefromtarkovEN/7057",
    "date": "2026-12-16T15:16:11+00:00",
    "title": "All #EscapefromTarkov players have been granted compensation for the duration of the maintenance period.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7056",
-   "url": "https://t.me/escapefromtarkovEN/7056",
-   "date": "2026-12-15T12:00:40+00:00",
-   "title": "UNTARControl #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7055",
-   "url": "https://t.me/escapefromtarkovEN/7055",
-   "date": "2026-12-14T21:03:31+00:00",
-   "title": "Dear players!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7054",
-   "url": "https://t.me/escapefromtarkovEN/7054",
-   "date": "2026-12-13T21:28:42+00:00",
-   "title": "Dear Players!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7053",
-   "url": "https://t.me/escapefromtarkovEN/7053",
-   "date": "2026-12-13T17:02:35+00:00",
-   "title": "We are temporarily suspending the Escape from Tarkov servers to perform technical maintenance.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7052",
-   "url": "https://t.me/escapefromtarkovEN/7052",
-   "date": "2026-12-12T12:10:29+00:00",
-   "title": "UNTARControl #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7051",
-   "url": "https://t.me/escapefromtarkovEN/7051",
-   "date": "2026-12-11T20:36:11+00:00",
-   "title": "Bot Improvements in CheckPoint and Last Hero in #TarkovArena",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7050",
-   "url": "https://t.me/escapefromtarkovEN/7050",
-   "date": "2026-12-11T15:00:21+00:00",
-   "title": "Hold the Point is underway!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7049",
-   "url": "https://t.me/escapefromtarkovEN/7049",
-   "date": "2026-12-11T13:07:30+00:00",
-   "title": "We are launching a series of Steam bundles featuring games where the stakes are high and victory requires a…",
    "codes": []
   }
  ]
