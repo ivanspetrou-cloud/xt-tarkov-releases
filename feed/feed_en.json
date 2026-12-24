@@ -1,8 +1,15 @@
 {
- "t": 1798043371613,
+ "t": 1798129389888,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7077",
+   "url": "https://t.me/escapefromtarkovEN/7077",
+   "date": "2026-12-24T16:01:38+00:00",
+   "title": "It’s been a huge year for Tarkov, with one more big moment just ahead.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7070",
    "url": "https://t.me/escapefromtarkovEN/7070",
@@ -85,13 +92,6 @@
    "url": "https://t.me/escapefromtarkovEN/7058",
    "date": "2026-12-16T17:32:39+00:00",
    "title": "Ground Zero: a new Tactical Map in #TarkovArena",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7057",
-   "url": "https://t.me/escapefromtarkovEN/7057",
-   "date": "2026-12-16T15:16:11+00:00",
-   "title": "All #EscapefromTarkov players have been granted compensation for the duration of the maintenance period.",
    "codes": []
   }
  ]
