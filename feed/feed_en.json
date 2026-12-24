@@ -1,8 +1,15 @@
 {
- "t": 1798129389888,
+ "t": 1798147642191,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7078",
+   "url": "https://t.me/escapefromtarkovEN/7078",
+   "date": "2026-12-24T18:08:13+00:00",
+   "title": "The Expansion Hub is coming to Escape from Tarkov: Arena!",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7077",
    "url": "https://t.me/escapefromtarkovEN/7077",
@@ -85,13 +92,6 @@
    "url": "https://t.me/escapefromtarkovEN/7059",
    "date": "2026-12-17T09:41:31+00:00",
    "title": "Snipers, to your positions!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7058",
-   "url": "https://t.me/escapefromtarkovEN/7058",
-   "date": "2026-12-16T17:32:39+00:00",
-   "title": "Ground Zero: a new Tactical Map in #TarkovArena",
    "codes": []
   }
  ]
