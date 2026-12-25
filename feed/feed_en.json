@@ -1,8 +1,15 @@
 {
- "t": 1798216100933,
+ "t": 1798234307586,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7080",
+   "url": "https://t.me/escapefromtarkovEN/7080",
+   "date": "2026-12-25T17:12:40+00:00",
+   "title": "Watch the next episode of TarkovTV LIVE on December 26 at 2:00 PM GMT / 09:00 AM EST.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7079",
    "url": "https://t.me/escapefromtarkovEN/7079",
@@ -85,13 +92,6 @@
    "url": "https://t.me/escapefromtarkovEN/7061",
    "date": "2026-12-17T18:06:30+00:00",
    "title": "Two holidays are approaching at once: Christmas and the start of #UNTARControl season!",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7060",
-   "url": "https://t.me/escapefromtarkovEN/7060",
-   "date": "2026-12-17T14:00:31+00:00",
-   "title": "The #UNTARControl season will show what the Norvinsk region would look like under tightened UN control.",
    "codes": []
   }
  ]
