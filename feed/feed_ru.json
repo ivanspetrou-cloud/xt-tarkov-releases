@@ -1,8 +1,15 @@
 {
- "t": 1798043370896,
+ "t": 1798216100443,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7358",
+   "url": "https://t.me/escapefromtarkovRU/7358",
+   "date": "2026-12-25T16:00:22+00:00",
+   "title": "Завтра, 26 декабря, в 10:00 МСК мы планируем установку обновления 1.4.0.0 для #EscapefromTarkov.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7357",
    "url": "https://t.me/escapefromtarkovRU/7357",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovRU/7339",
    "date": "2026-12-09T13:18:01+00:00",
    "title": "UNTARControl #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7338",
-   "url": "https://t.me/escapefromtarkovRU/7338",
-   "date": "2026-12-09T10:29:04+00:00",
-   "title": "Технические работы на серверах #EscapefromTarkov завершены.",
    "codes": []
   }
  ]

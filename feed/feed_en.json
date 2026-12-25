@@ -1,8 +1,15 @@
 {
- "t": 1798147642191,
+ "t": 1798216100933,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7079",
+   "url": "https://t.me/escapefromtarkovEN/7079",
+   "date": "2026-12-25T16:00:27+00:00",
+   "title": "Tomorrow, December 26 at 7:00 AM GMT / 2:00 AM EST, we are planning to install updates 1.4.0.0 for…",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7078",
    "url": "https://t.me/escapefromtarkovEN/7078",
@@ -85,13 +92,6 @@
    "url": "https://t.me/escapefromtarkovEN/7060",
    "date": "2026-12-17T14:00:31+00:00",
    "title": "The #UNTARControl season will show what the Norvinsk region would look like under tightened UN control.",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7059",
-   "url": "https://t.me/escapefromtarkovEN/7059",
-   "date": "2026-12-17T09:41:31+00:00",
-   "title": "Snipers, to your positions!",
    "codes": []
   }
  ]
