@@ -1,8 +1,59 @@
 {
- "t": 1798298026788,
+ "t": 1798313962546,
  "channel": "metadvij",
  "name": "Тарковское Метадвижение",
  "posts": [
+  {
+   "id": "metadvij/5536",
+   "url": "https://t.me/metadvij/5536",
+   "date": "2026-12-26T17:44:55+00:00",
+   "title": "Гайд по прохождению «UNTAR CONTROL» и «End of Line»",
+   "codes": []
+  },
+  {
+   "id": "metadvij/5535",
+   "url": "https://t.me/metadvij/5535",
+   "date": "2026-12-26T17:28:21+00:00",
+   "title": "Балансировочные изменения патрона калибра 5.7х28",
+   "codes": []
+  },
+  {
+   "id": "metadvij/5533",
+   "url": "https://t.me/metadvij/5533",
+   "date": "2026-12-26T16:47:30+00:00",
+   "title": "Миротворческие промокоды от разработчиков",
+   "codes": [
+    {
+     "code": "INSIDERGAMING",
+     "note": ""
+    },
+    {
+     "code": "4GAMER",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "metadvij/5532",
+   "url": "https://t.me/metadvij/5532",
+   "date": "2026-12-26T16:28:52+00:00",
+   "title": "Выбор и перемещение нескольких предметов в Таркове",
+   "codes": []
+  },
+  {
+   "id": "metadvij/5529",
+   "url": "https://t.me/metadvij/5529",
+   "date": "2026-12-26T16:14:33+00:00",
+   "title": "Зима накрыла Тарков",
+   "codes": []
+  },
+  {
+   "id": "metadvij/5528",
+   "url": "https://t.me/metadvij/5528",
+   "date": "2026-12-26T15:53:14+00:00",
+   "title": "Глобальный квест для открытия Барахолки",
+   "codes": []
+  },
   {
    "id": "metadvij/5527",
    "url": "https://t.me/metadvij/5527",
@@ -22,27 +73,6 @@
    "url": "https://t.me/metadvij/5517",
    "date": "2026-12-26T15:07:55+00:00",
    "title": "Новые оружейные модули",
-   "codes": []
-  },
-  {
-   "id": "metadvij/5516",
-   "url": "https://t.me/metadvij/5516",
-   "date": "2026-12-26T15:06:23+00:00",
-   "title": "Новые стримерские предметы в Таркове",
-   "codes": []
-  },
-  {
-   "id": "metadvij/5515",
-   "url": "https://t.me/metadvij/5515",
-   "date": "2026-12-26T14:59:02+00:00",
-   "title": "BREAKING: Клановое DLC появится вместе с третьим сезоном в Таркове",
-   "codes": []
-  },
-  {
-   "id": "metadvij/5507",
-   "url": "https://t.me/metadvij/5507",
-   "date": "2026-12-26T14:54:29+00:00",
-   "title": "Новая локация «МВД» в Таркове",
    "codes": []
   },
   {
