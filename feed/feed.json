@@ -1,8 +1,15 @@
 {
- "t": 1798544296183,
+ "t": 1798573936279,
  "channel": "metadvij",
  "name": "Тарковское Метадвижение",
  "posts": [
+  {
+   "id": "metadvij/5569",
+   "url": "https://t.me/metadvij/5569",
+   "date": "2026-12-29T15:03:27+00:00",
+   "title": "Новый тяжёлый бронежилет UNTAR",
+   "codes": []
+  },
   {
    "id": "metadvij/5568",
    "url": "https://t.me/metadvij/5568",
@@ -199,18 +206,6 @@
    "codes": [
     {
      "code": "TARKOVHALLOWEEN",
-     "note": ""
-    }
-   ]
-  },
-  {
-   "id": "metadvij/5285",
-   "url": "https://t.me/metadvij/5285",
-   "date": "2026-10-30T13:42:53+00:00",
-   "title": "Новый Хэллоуинский промокод",
-   "codes": [
-    {
-     "code": "UNDEADTARKOV",
      "note": ""
     }
    ]
