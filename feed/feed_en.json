@@ -1,8 +1,15 @@
 {
- "t": 1798648099949,
+ "t": 1798669499496,
  "channel": "escapefromtarkovEN",
  "name": "Escape from Tarkov Official",
  "posts": [
+  {
+   "id": "escapefromtarkovEN/7151",
+   "url": "https://t.me/escapefromtarkovEN/7151",
+   "date": "2026-12-30T18:42:59+00:00",
+   "title": "Balancing changes have been made in the seasonal mode of #EscapefromTarkov.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovEN/7150",
    "url": "https://t.me/escapefromtarkovEN/7150",
@@ -134,13 +141,6 @@
    "url": "https://t.me/escapefromtarkovEN/7132",
    "date": "2026-12-26T15:08:51+00:00",
    "title": "PKP #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovEN/7128",
-   "url": "https://t.me/escapefromtarkovEN/7128",
-   "date": "2026-12-26T15:06:59+00:00",
-   "title": "New PMC apparel sets #EscapefromTarkov",
    "codes": []
   }
  ]

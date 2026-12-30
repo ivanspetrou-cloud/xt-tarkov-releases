@@ -1,8 +1,15 @@
 {
- "t": 1798648099542,
+ "t": 1798669499085,
  "channel": "escapefromtarkovRU",
  "name": "Escape from Tarkov | Официальный канал",
  "posts": [
+  {
+   "id": "escapefromtarkovRU/7413",
+   "url": "https://t.me/escapefromtarkovRU/7413",
+   "date": "2026-12-30T18:42:55+00:00",
+   "title": "Внесены балансировочные правки в сезонном режиме #EscapefromTarkov.",
+   "codes": []
+  },
   {
    "id": "escapefromtarkovRU/7412",
    "url": "https://t.me/escapefromtarkovRU/7412",
@@ -113,13 +120,6 @@
    "url": "https://t.me/escapefromtarkovRU/7394",
    "date": "2026-12-26T15:06:53+00:00",
    "title": "Новые комплекты кастомизации ЧВК #EscapefromTarkov",
-   "codes": []
-  },
-  {
-   "id": "escapefromtarkovRU/7388",
-   "url": "https://t.me/escapefromtarkovRU/7388",
-   "date": "2026-12-26T15:06:18+00:00",
-   "title": "Новые оружейные модули #EscapefromTarkov",
    "codes": []
   }
  ]
